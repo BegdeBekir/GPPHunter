@@ -4,6 +4,10 @@
 
 **Find and decrypt Group Policy Preferences passwords (cpassword, MS14-025) and credentials in logon / startup scripts on SYSVOL and NETLOGON.**
 
+![GPPHunter — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 Before MS14-025, the Group Policy editor let administrators set local account, service and scheduled-task passwords
 through Group Policy Preferences. The password is stored in SYSVOL as `cpassword`, AES-256 encrypted with a key that
 Microsoft published in the protocol documentation, so any domain user can decrypt it. The patch stopped new ones from
